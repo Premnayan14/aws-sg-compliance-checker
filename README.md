@@ -155,32 +155,30 @@ src/lambda_function.py
 
 # Screenshots
 
-Add the following screenshots inside a folder named **screenshots**.
+## Lambda Function
 
-1. EventBridge Scheduler
+![Lambda Function](screenshots/lambda-function.png)
 
-2. Lambda Function
+## EventBridge Scheduler
 
-3. IAM Role
+![EventBridge Scheduler](screenshots/eventbridge-scheduler.png)
 
-4. S3 Bucket with Reports
+## IAM Role
 
-5. SNS Email Notification
+![IAM Role](screenshots/iam-role.png)
 
-6. Successful Lambda Execution (CloudWatch Logs)
+## S3 Bucket
 
-Example:
+![S3 Bucket](screenshots/s3-bucket.png)
 
-```
-screenshots/
-├── scheduler.png
-├── lambda.png
-├── iam-role.png
-├── s3-report.png
-├── sns-email.png
-└── cloudwatch.png
-```
+## SNS Email Notification
 
+![SNS Email Notification](screenshots/sns-email.png)
+
+## CloudWatch Logs
+
+![CloudWatch Logs](screenshots/cloudwatch-logs.png)
+    
 ---
 
 # Challenges Faced
