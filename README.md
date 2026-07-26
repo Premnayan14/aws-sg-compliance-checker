@@ -16,22 +16,6 @@ The AWS Security Group Compliance Checker is a serverless solution that automati
 
 ---
 
-# Architecture
-
-```
-             EventBridge Scheduler
-                     │
-                     ▼
-             AWS Lambda Function
-                     │
-      ┌──────────────┼──────────────┐
-      ▼              ▼              ▼
-  EC2 Security    Amazon S3      Amazon SNS
-   Groups         Reports        Email Alert
-```
-
----
-
 # AWS Services Used
 
 - AWS Lambda
