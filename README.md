@@ -8,6 +8,14 @@ The solution runs automatically every hour using Amazon EventBridge Scheduler, i
 
 ---
 
+## Architecture Diagram
+
+The AWS Security Group Compliance Checker is a serverless solution that automatically audits EC2 Security Groups every hour. Amazon EventBridge triggers an AWS Lambda function, which checks security group rules, stores compliance reports in Amazon S3, and sends email notifications through Amazon SNS.
+
+![Architecture Diagram](screenshots/architecture-diagram.png)
+
+---
+
 # Architecture
 
 ```
