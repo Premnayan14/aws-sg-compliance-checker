@@ -214,6 +214,6 @@ aws-sg-compliance-checker/
 
 Prem Nayan
 
-B.Tech CSE (AI & ML)
+B.Tech CSE 
 
 Lovely Professional University
